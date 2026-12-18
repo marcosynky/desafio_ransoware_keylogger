@@ -1,0 +1,30 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Arquivos sensíveis
+.env
+*.key
+*.pem
+
+# Arquivos gerados pelo laboratório
+examples/arquivos_teste/*
+!examples/arquivos_teste/.gitkeep
+
+examples/entrada_voluntaria.txt
+examples/manifesto_sha256.json
+examples/relatorio_defesa.json
+examples/logs_exemplo.txt
+
+# Configurações locais do PyCharm
+.idea/
